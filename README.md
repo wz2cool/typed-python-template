@@ -20,4 +20,4 @@ uv run ruff format .
 uv run pytest
 ```
 
-VS Code and PyCharm can both use the `.venv` created by `uv sync --dev`.
+1VS Code and PyCharm can both use the `.venv` created by `uv sync --dev`.
